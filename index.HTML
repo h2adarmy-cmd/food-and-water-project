@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Food and Water – Deliberation Project</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', sans-serif; }
+
+    body {
+      background: linear-gradient(to bottom, #e8f5e9, #e3f2fd);
+      color: #2c3e50;
+      display: none;
+      animation: fadeIn 1.5s ease-in;
+    }
+
+    #page1 {
+      background: linear-gradient(135deg, #e8f5e9, #c8e6c9);
+      background-size: cover;
+      background-position: center;
+    }
+
+    #page2 {
+      background: linear-gradient(rgba(255,255,255,0.88), rgba(255,255,255,0.88)),
+        url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee');
+      background-size: cover;
+      background-position: center;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    header {
+      background: linear-gradient(90deg, #2e7d32, #1565c0);
+      color: white;
+      padding: 25px;
+      text-align: center;
+    }
+
+    header h1 { font-size: 2.5rem; }
+    header p { font-size: 1.1rem; margin-top: 8px; }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      background: #ffffff;
+      padding: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    nav button {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+      background: linear-gradient(to right, #43a047, #1e88e5);
+      color: white;
+      font-size: 1rem;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    nav button:hover {
+      transform: scale(1.05);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    section {
+      display: none;
+      padding: 40px;
+      max-width: 1100px;
+      margin: auto;
+      animation: slideUp 0.8s ease;
+      border-radius: 20px;
+    }
+
+    /* Page-wise background colors */
+    #page1 {
+      background: linear-gradient(135deg, #f1f8e9, #e8f5e9);
+    }
+
+    #page2 {
+      background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+    }
+
+    #page3 {
+      background: linear-gradient(135deg, #fff8e1, #ffecb3);
+    }
+
+    @keyframes slideUp {
+      from { transform: translateY(30px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    section.active { display: block; }
+
+    h2 { color: #1b5e20; margin-bottom: 15px; }
+    h3 { margin-top: 20px; color: #0d47a1; }
+
+    p { margin: 10px 0; line-height: 1.7; }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 15px;
+      margin: 20px 0;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    }
+
+    .flowchart {
+      margin-top: 15px;
+      padding: 15px;
+      background: #f1f8e9;
+      border-left: 6px solid #558b2f;
+      border-radius: 8px;
+    }
+
+    .did-you-know {
+      background: #fff3e0;
+      border-left: 6px solid #ef6c00;
+      padding: 15px;
+      border-radius: 8px;
+      margin-top: 20px;
+      font-style: italic;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      background: #eceff1;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Food and Water</h1>
+  <p>Deliberation Project | Team Prithvi & Team Agni</p>
+  <p>Name: V. Ashwintej | Class: 9th A Section</p>
+</header>
+
+<nav>
+  <button onclick="showPage('page1')">Food</button>
+  <button onclick="showPage('page2')">Water</button>
+  <button onclick="showPage('page3')">Equality & Delivery</button>
+</nav>
+
+<section id="page1" class="active">
+  <img src="https://images.unsplash.com/photo-1523741543316-beb7fc7023d8" alt="Farmer and crop field" style="width:100%;border-radius:18px;margin-bottom:25px;box-shadow:0 8px 20px rgba(0,0,0,0.2);">
+  <h2>Sources of Food</h2>
+  <div class="card">
+    <p>Food is one of the basic necessities of life. It provides energy, helps in growth, repairs the body, and protects us from diseases.</p>
+    <h3>Major Sources of Food</h3>
+    <ul>
+      <li><b>Plant Sources:</b> Rice, wheat, maize, fruits, vegetables, pulses, nuts, and oils</li>
+      <li><b>Animal Sources:</b> Milk, eggs, meat, fish, honey</li>
+    </ul>
+    <h3>Types of Food Based on Function</h3>
+    <ul>
+      <li>Energy-giving foods (rice, wheat, sugar)</li>
+      <li>Body-building foods (pulses, milk, eggs)</li>
+      <li>Protective foods (fruits and vegetables)</li>
+    </ul>
+    <div class="flowchart">
+      Soil → Crops → Harvesting → Storage → Consumption
+    </div>
+    <h3>Types of Energy Related to Food</h3>
+    <ul>
+      <li><b>Solar Energy:</b> Used by plants to make food through photosynthesis</li>
+      <li><b>Human Energy:</b> Farmers use physical energy for farming activities</li>
+      <li><b>Animal Energy:</b> Bullocks and animals help in ploughing fields</li>
+      <li><b>Mechanical Energy:</b> Tractors and machines used in modern farming</li>
+      <li><b>Electrical Energy:</b> Used for irrigation pumps and storage</li>
+    </ul>
+  </div>
+  <div class="did-you-know">
+    Did you know? Nearly one-third of food produced globally is wasted every year.
+  </div>
+</section>
+
+<section id="page2">
+  <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e" alt="Water dams and natural water sources" style="width:100%;border-radius:18px;margin-bottom:25px;box-shadow:0 8px 20px rgba(0,0,0,0.2);">
+  <h2>Sources of Water</h2>
+  <div class="card">
+    <p>Water is essential for drinking, cooking, farming, industries, and maintaining life on Earth.</p>
+    <h3>Main Sources of Water</h3>
+    <ul>
+      <li><b>Surface Water:</b> Rivers, lakes, ponds, reservoirs</li>
+      <li><b>Ground Water:</b> Wells, hand pumps, tube wells</li>
+      <li><b>Rainwater:</b> Natural source that refills rivers and groundwater</li>
+    </ul>
+    <h3>Types of Water</h3>
+    <ul>
+      <li>Fresh water</li>
+      <li>Saline water</li>
+      <li>Potable (drinking) water</li>
+    </ul>
+    <div class="flowchart">
+      Rain → Collection → Purification → Storage → Usage
+    </div>
+  </div>
+  <div class="did-you-know">
+    Did you know? Only about 1% of Earth’s water is usable freshwater.
+  </div>
+</section>
+
+<section id="page3">
+  <img src="https://images.unsplash.com/photo-1509099836639-18ba1795216d" alt="Food and water distribution" style="width:100%;border-radius:15px;margin-bottom:20px;">
+  <h2>Food & Water for Everyone</h2>
+  <div class="card">
+    <p>Food and water are basic human rights, but many people around the world still suffer due to scarcity.</p>
+    <h3>Why Everyone Does Not Get Enough?</h3>
+    <ul>
+      <li>Poverty and unemployment</li>
+      <li>Natural disasters like droughts and floods</li>
+      <li>Unequal distribution</li>
+      <li>Wastage of resources</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h3>Solutions for Equal Access</h3>
+    <ul>
+      <li>Improving farming techniques</li>
+      <li>Building more water storage systems</li>
+      <li>Reducing food and water wastage</li>
+      <li>Government welfare schemes</li>
+      <li>Community participation</li>
+    </ul>
+    <div class="flowchart">
+      Awareness → Conservation → Proper Distribution → Sustainability
+    </div>
+  </div>
+  <div class="did-you-know">
+    Did you know? Sustainable use of food and water can help future generations survive.
+  </div>
+</section>
+
+<footer>
+  <div class="card">
+    <h3>Conclusion</h3>
+    <p>Food and water are precious resources that support all life on Earth. Farmers play a vital role in producing food, while water projects like dams ensure a steady supply of water for agriculture, industries, and homes.</p>
+    <p>Conserving food and water is not only the responsibility of governments but also of every individual. By reducing wastage, protecting natural sources, and using resources wisely, we can ensure food and water security for everyone.</p>
+    <p>Through awareness, technology, and cooperation, a sustainable and equitable future can be achieved.</p>
+  </div>
+  Created by Varikuppala Ashwintej
+</footer>
+
+<script>
+  // Password Protection
+  const password = prompt('Enter password to access the project:' );
+  if (password === '5685899') {
+    document.body.style.display = 'block';
+  } else {
+    alert('Incorrect password');
+    document.body.innerHTML = '';
+  }
+
+  function showPage(pageId) {
+    document.querySelectorAll('section').forEach(sec => sec.classList.remove('active'));
+    document.getElementById(pageId).classList.add('active');
+  }
+</script>
+
+</body>
+</html>
